@@ -1,0 +1,20 @@
+# Build outputs
+dist/
+
+# Project-local build dependencies
+tools/
+
+# PowerShell temporary and diagnostic files
+*.log
+*.tmp
+*.bak
+*.clixml
+
+# Windows metadata
+Thumbs.db
+Desktop.ini
+
+# Editor settings
+.vscode/
+.idea/
+*.code-workspace
